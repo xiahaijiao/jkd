@@ -6,6 +6,8 @@
 https://www.oracle.com/java/technologies/javase/javase8u211-later-archive-downloads.html
 
 
+https://github.com/xiahaijiao/jkd/blob/main/%E5%AE%89%E8%A3%85%E5%8C%85/server/arm-server.zip
+
 
 ```
 
